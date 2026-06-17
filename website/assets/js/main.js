@@ -24,23 +24,23 @@ document.addEventListener('DOMContentLoaded', () => {
    ========================================== */
 function initHeader() {
   const header = document.querySelector('.header');
-  const mobileToggle = document.querySelector('.mobile-nav-toggle');
-  const nav = document.querySelector('.nav');
-  const navLinksWithDropdown = document.querySelectorAll('.nav-item > .nav-link');
+  const mobileToggle = document.querySelector('.header__mobile-toggle');
+  const nav = document.querySelector('.header__nav');
+  const navLinksWithDropdown = document.querySelectorAll('.header__nav-item > .header__nav-link');
 
   // Sticky header class on scroll
   window.addEventListener('scroll', () => {
     if (window.scrollY > 50) {
-      header.classList.add('scrolled');
+      header.classList.add('header--scrolled');
     } else {
-      header.classList.remove('scrolled');
+      header.classList.remove('header--scrolled');
     }
   });
 
   // Mobile menu toggle
   if (mobileToggle && nav) {
     mobileToggle.addEventListener('click', () => {
-      nav.classList.toggle('open');
+      nav.classList.toggle('header__nav--open');
       const icon = mobileToggle.querySelector('i');
       if (icon) {
         icon.classList.toggle('fa-bars');
@@ -56,7 +56,7 @@ function initHeader() {
       if (window.innerWidth <= 991) {
         e.preventDefault();
         const parent = link.parentElement;
-        parent.classList.toggle('active-dropdown');
+        parent.classList.toggle('header__nav-item--active-dropdown');
       }
     });
   });
@@ -66,16 +66,16 @@ function initHeader() {
    2. HERO SLIDER
    ========================================== */
 function initHeroSlider() {
-  const slides = document.querySelectorAll('.hero-slide');
+  const slides = document.querySelectorAll('.hero__slide');
   if (slides.length === 0) return;
   
   let currentSlide = 0;
   const slideInterval = 6000; // 6 seconds
 
   function nextSlide() {
-    slides[currentSlide].classList.remove('active');
+    slides[currentSlide].classList.remove('hero__slide--active');
     currentSlide = (currentSlide + 1) % slides.length;
-    slides[currentSlide].classList.add('active');
+    slides[currentSlide].classList.add('hero__slide--active');
   }
 
   // Start auto play
@@ -89,8 +89,8 @@ function initBeforeAfterSlider() {
   const slider = document.querySelector('.ba-slider');
   if (!slider) return;
 
-  const beforeImage = slider.querySelector('.ba-before');
-  const handle = slider.querySelector('.ba-handle');
+  const beforeImage = slider.querySelector('.ba-slider__image--before');
+  const handle = slider.querySelector('.ba-slider__handle');
   let isDragging = false;
 
   function setSliderPosition(x) {
@@ -142,15 +142,15 @@ function initBeforeAfterSlider() {
    4. SERVICES INTERACTIVE TABS FILTER
    ========================================== */
 function initServicesFilter() {
-  const tabBtns = document.querySelectorAll('.tab-btn');
+  const tabBtns = document.querySelectorAll('.services__tab-btn');
   const serviceCards = document.querySelectorAll('.service-card');
   if (tabBtns.length === 0 || serviceCards.length === 0) return;
 
   tabBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       // Update active tab button style
-      tabBtns.forEach(b => b.classList.remove('active'));
-      btn.classList.add('active');
+      tabBtns.forEach(b => b.classList.remove('services__tab-btn--active'));
+      btn.classList.add('services__tab-btn--active');
 
       const filterValue = btn.getAttribute('data-filter');
 
@@ -180,22 +180,22 @@ function initServicesFilter() {
    5. ACCORDION (Highlights & FAQ)
    ========================================== */
 function initAccordion() {
-  const accordions = document.querySelectorAll('.accordion-header');
+  const accordions = document.querySelectorAll('.accordion__header');
   if (accordions.length === 0) return;
 
   accordions.forEach(header => {
     header.addEventListener('click', () => {
       const parent = header.parentElement;
-      const isActive = parent.classList.contains('active');
+      const isActive = parent.classList.contains('accordion__item--active');
       
       // Close other accordion items in the same container
       const container = parent.parentElement;
-      const items = container.querySelectorAll('.accordion-item');
-      items.forEach(item => item.classList.remove('active'));
+      const items = container.querySelectorAll('.accordion__item');
+      items.forEach(item => item.classList.remove('accordion__item--active'));
 
       // Toggle current
       if (!isActive) {
-        parent.classList.add('active');
+        parent.classList.add('accordion__item--active');
       }
     });
   });
@@ -205,10 +205,10 @@ function initAccordion() {
    6. TESTIMONIALS SLIDER
    ========================================== */
 function initTestimonialsSlider() {
-  const slides = document.querySelectorAll('.testimonial-slide');
-  const prevBtn = document.querySelector('.testimonials-slider .slider-arrow-prev');
-  const nextBtn = document.querySelector('.testimonials-slider .slider-arrow-next');
-  const dotsContainer = document.querySelector('.testimonials-slider .slider-dots');
+  const slides = document.querySelectorAll('.testimonials__slide');
+  const prevBtn = document.querySelector('.testimonials-slider .testimonials__arrow--prev');
+  const nextBtn = document.querySelector('.testimonials-slider .testimonials__arrow--next');
+  const dotsContainer = document.querySelector('.testimonials-slider .testimonials__dots');
   if (slides.length === 0) return;
 
   let currentIdx = 0;
@@ -216,22 +216,22 @@ function initTestimonialsSlider() {
   // Generate pagination dots
   slides.forEach((_, i) => {
     const dot = document.createElement('div');
-    dot.classList.add('slider-dot');
-    if (i === 0) dot.classList.add('active');
+    dot.classList.add('testimonials__dot');
+    if (i === 0) dot.classList.add('testimonials__dot--active');
     dot.addEventListener('click', () => showSlide(i));
     dotsContainer.appendChild(dot);
   });
 
-  const dots = document.querySelectorAll('.testimonials-slider .slider-dot');
+  const dots = document.querySelectorAll('.testimonials-slider .testimonials__dot');
 
   function showSlide(index) {
-    slides[currentIdx].classList.remove('active');
-    dots[currentIdx].classList.remove('active');
+    slides[currentIdx].classList.remove('testimonials__slide--active');
+    dots[currentIdx].classList.remove('testimonials__dot--active');
     
     currentIdx = (index + slides.length) % slides.length;
     
-    slides[currentIdx].classList.add('active');
-    dots[currentIdx].classList.add('active');
+    slides[currentIdx].classList.add('testimonials__slide--active');
+    dots[currentIdx].classList.add('testimonials__dot--active');
   }
 
   if (prevBtn) {
@@ -242,7 +242,7 @@ function initTestimonialsSlider() {
   }
   
   // Initialize first slide
-  slides[currentIdx].classList.add('active');
+  slides[currentIdx].classList.add('testimonials__slide--active');
 }
 
 /* ==========================================
@@ -280,9 +280,9 @@ function initShopAndCart() {
   const cartCloseBtn = document.getElementById('cartCloseBtn');
   const drawerOverlay = document.getElementById('drawerOverlay');
   const addCartBtns = document.querySelectorAll('.add-to-cart-btn');
-  const cartItemsContainer = document.querySelector('.cart-drawer-body');
-  const cartBadge = document.querySelector('.cart-badge');
-  const cartSubtotalEl = document.querySelector('.cart-subtotal-price');
+  const cartItemsContainer = document.querySelector('.cart-drawer__body');
+  const cartBadge = document.querySelector('.header__cart-badge');
+  const cartSubtotalEl = document.querySelector('.cart-drawer__subtotal-price');
   const checkoutBtn = document.getElementById('checkoutBtn');
 
   // Load cart from localStorage
@@ -312,13 +312,13 @@ function initShopAndCart() {
   }
 
   function openCart() {
-    cartDrawer.classList.add('open');
-    if (drawerOverlay) drawerOverlay.classList.add('open');
+    cartDrawer.classList.add('cart-drawer--open');
+    if (drawerOverlay) drawerOverlay.classList.add('drawer-overlay--open');
   }
 
   function closeCart() {
-    cartDrawer.classList.remove('open');
-    if (drawerOverlay) drawerOverlay.classList.remove('open');
+    cartDrawer.classList.remove('cart-drawer--open');
+    if (drawerOverlay) drawerOverlay.classList.remove('drawer-overlay--open');
   }
 
   // Shop item logic - Bind Click to Add to Cart
@@ -368,7 +368,7 @@ function initShopAndCart() {
 
     if (cart.length === 0) {
       cartItemsContainer.innerHTML = `
-        <div class="cart-empty-message">
+        <div class="cart-drawer__empty-message">
           <i class="fas fa-shopping-bag"></i>
           <p>Your shopping cart is currently empty.</p>
         </div>
@@ -387,20 +387,20 @@ function initShopAndCart() {
       subtotal += itemSub;
 
       const itemHtml = document.createElement('div');
-      itemHtml.classList.add('cart-item');
+      itemHtml.classList.add('cart-drawer__item');
       itemHtml.innerHTML = `
-        <img class="cart-item-img" src="${item.img}" alt="${item.title}">
-        <div class="cart-item-details">
-          <h4 class="cart-item-title">${item.title}</h4>
-          <p class="cart-item-price-qty">${item.quantity} × <span>$${item.price.toFixed(2)}</span></p>
+        <img class="cart-drawer__item-img" src="${item.img}" alt="${item.title}">
+        <div class="cart-drawer__item-details">
+          <h4 class="cart-drawer__item-title">${item.title}</h4>
+          <p class="cart-drawer__item-price-qty">${item.quantity} × <span class="cart-drawer__item-price">$${item.price.toFixed(2)}</span></p>
         </div>
-        <div class="cart-item-remove" data-id="${item.id}">
+        <div class="cart-drawer__item-remove" data-id="${item.id}">
           <i class="fas fa-times"></i>
         </div>
       `;
 
       // Remove from cart binder
-      const removeBtn = itemHtml.querySelector('.cart-item-remove');
+      const removeBtn = itemHtml.querySelector('.cart-drawer__item-remove');
       removeBtn.addEventListener('click', () => {
         removeFromCart(item.id);
       });
@@ -440,9 +440,9 @@ function initShopAndCart() {
    9. VIDEO MODAL POPUP
    ========================================== */
 function initVideoModal() {
-  const openBtns = document.querySelectorAll('.play-video-btn');
+  const openBtns = document.querySelectorAll('.hero__play-video-btn');
   const modal = document.querySelector('.video-modal');
-  const closeBtn = document.querySelector('.video-modal-close');
+  const closeBtn = document.querySelector('.video-modal__close');
   const iframe = modal ? modal.querySelector('iframe') : null;
   if (!modal || !closeBtn || !iframe) return;
 
@@ -451,18 +451,18 @@ function initVideoModal() {
       e.preventDefault();
       const videoSrc = btn.getAttribute('data-video');
       iframe.setAttribute('src', videoSrc + "?autoplay=1");
-      modal.classList.add('open');
+      modal.classList.add('video-modal--open');
     });
   });
 
   closeBtn.addEventListener('click', () => {
-    modal.classList.remove('open');
+    modal.classList.remove('video-modal--open');
     iframe.setAttribute('src', '');
   });
 
   modal.addEventListener('click', (e) => {
     if (e.target === modal) {
-      modal.classList.remove('open');
+      modal.classList.remove('video-modal--open');
       iframe.setAttribute('src', '');
     }
   });
@@ -481,17 +481,17 @@ function initSearchOverlay() {
 
   openBtn.addEventListener('click', (e) => {
     e.preventDefault();
-    overlay.classList.add('open');
+    overlay.classList.add('search-overlay--open');
     setTimeout(() => searchInput.focus(), 300);
   });
 
   closeBtn.addEventListener('click', () => {
-    overlay.classList.remove('open');
+    overlay.classList.remove('search-overlay--open');
   });
 
   overlay.addEventListener('click', (e) => {
     if (e.target === overlay) {
-      overlay.classList.remove('open');
+      overlay.classList.remove('search-overlay--open');
     }
   });
 
@@ -501,7 +501,7 @@ function initSearchOverlay() {
       const query = searchInput.value.trim();
       if (query) {
         showNotification(`Simulated search for: "${query}". (Result: 0 pages found. This is a static theme replica.)`, 'info');
-        overlay.classList.remove('open');
+        overlay.classList.remove('search-overlay--open');
         searchInput.value = '';
       }
     });
@@ -517,7 +517,7 @@ function initNewsletterForm() {
 
   form.addEventListener('submit', (e) => {
     e.preventDefault();
-    const emailInput = form.querySelector('.newsletter-input');
+    const emailInput = form.querySelector('.footer__newsletter-input');
     const agreeCheck = document.getElementById('newsletterAgree');
     
     if (!agreeCheck || !agreeCheck.checked) {

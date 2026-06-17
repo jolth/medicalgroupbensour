@@ -23,22 +23,22 @@
   <!-- Topbar -->
   <div class="topbar">
     <div class="container">
-      <div class="topbar-left">
-        <div class="topbar-item">
+      <div class="topbar__left">
+        <div class="topbar__item">
           <i class="far fa-clock"></i>
           <span>Horario: Lun - Sáb 9:00 - 18:00</span>
         </div>
-        <div class="topbar-item">
+        <div class="topbar__item">
           <i class="fas fa-map-marker-alt"></i>
           <span>256th North Neusvill Avenue, 19302, USA</span>
         </div>
       </div>
-      <div class="topbar-right">
-        <div class="topbar-item">
-          <a href="about.html">Pagos y Envíos</a>
+      <div class="topbar__right">
+        <div class="topbar__item">
+          <a href="about.html" class="topbar__link">Pagos y Envíos</a>
         </div>
-        <div class="topbar-item">
-          <a href="about.html#faq">Preguntas Frecuentes</a>
+        <div class="topbar__item">
+          <a href="about.html#faq" class="topbar__link">Preguntas Frecuentes</a>
         </div>
       </div>
     </div>
@@ -48,60 +48,60 @@
   <header class="header">
     <div class="container">
       <!-- Logo -->
-      <a href="index.html" class="logo">
+      <a href="index.html" class="header__logo">
         <i class="fas fa-heartbeat" style="color: var(--main);"></i>
-        Elle<span>med</span>
+        Elle<span class="header__logo-span">med</span>
       </a>
 
       <!-- Navbar Menu -->
-      <nav class="nav">
-        <ul class="nav-list">
-          <li class="nav-item">
-            <a href="index.html" class="nav-link">Inicio</a>
+      <nav class="header__nav">
+        <ul class="header__nav-list">
+          <li class="header__nav-item">
+            <a href="index.html" class="header__nav-link">Inicio</a>
           </li>
-          <li class="nav-item">
-            <a href="about.html" class="nav-link">Clínica <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i></a>
+          <li class="header__nav-item">
+            <a href="about.html" class="header__nav-link">Clínica <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i></a>
             <ul class="dropdown">
-              <li class="dropdown-item"><a href="about.html" class="dropdown-link">Sobre Nosotros</a></li>
-              <li class="dropdown-item"><a href="about.html#team" class="dropdown-link">Nuestro Equipo</a></li>
-              <li class="dropdown-item"><a href="about.html#testimonials" class="dropdown-link">Opiniones</a></li>
-              <li class="dropdown-item"><a href="about.html#faq" class="dropdown-link">Preguntas Frecuentes</a></li>
+              <li class="dropdown__item"><a href="about.html" class="dropdown__link">Sobre Nosotros</a></li>
+              <li class="dropdown__item"><a href="about.html#team" class="dropdown__link">Nuestro Equipo</a></li>
+              <li class="dropdown__item"><a href="about.html#testimonials" class="dropdown__link">Opiniones</a></li>
+              <li class="dropdown__item"><a href="about.html#faq" class="dropdown__link">Preguntas Frecuentes</a></li>
             </ul>
           </li>
-          <li class="nav-item active">
-            <a href="services.html" class="nav-link">Procedimientos <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i></a>
+          <li class="header__nav-item header__nav-item--active">
+            <a href="services.html" class="header__nav-link">Procedimientos <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i></a>
             <ul class="dropdown">
-              <li class="dropdown-item"><a href="services.html?filter=face" class="dropdown-link">Lifting Facial</a></li>
-              <li class="dropdown-item"><a href="services.html?filter=body" class="dropdown-link">Corrección Corporal</a></li>
-              <li class="dropdown-item"><a href="services.html?filter=liposuction" class="dropdown-link">Liposucción</a></li>
-              <li class="dropdown-item"><a href="services.html?filter=breast" class="dropdown-link">Aumento de Pecho</a></li>
+              <li class="dropdown__item"><a href="services.html?filter=face" class="dropdown__link">Lifting Facial</a></li>
+              <li class="dropdown__item"><a href="services.html?filter=body" class="dropdown__link">Corrección Corporal</a></li>
+              <li class="dropdown__item"><a href="services.html?filter=liposuction" class="dropdown__link">Liposucción</a></li>
+              <li class="dropdown__item"><a href="services.html?filter=breast" class="dropdown__link">Aumento de Pecho</a></li>
             </ul>
           </li>
-          <li class="nav-item">
-            <a href="shop.html" class="nav-link">Tienda Cosmética <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i></a>
+          <li class="header__nav-item">
+            <a href="shop.html" class="header__nav-link">Tienda Cosmética <i class="fas fa-chevron-down" style="font-size: 0.7rem;"></i></a>
             <ul class="dropdown">
-              <li class="dropdown-item"><a href="shop.html" class="dropdown-link">Ver Productos</a></li>
-              <li class="dropdown-item"><a href="shop.html?cat=kits" class="dropdown-link">Sets de Belleza</a></li>
-              <li class="dropdown-item"><a href="shop.html?cat=face" class="dropdown-link">Cuidado Facial</a></li>
+              <li class="dropdown__item"><a href="shop.html" class="dropdown__link">Ver Productos</a></li>
+              <li class="dropdown__item"><a href="shop.html?cat=kits" class="dropdown__link">Sets de Belleza</a></li>
+              <li class="dropdown__item"><a href="shop.html?cat=face" class="dropdown__link">Cuidado Facial</a></li>
             </ul>
           </li>
-          <li class="nav-item">
-            <a href="contacts.html" class="nav-link">Contacto</a>
+          <li class="header__nav-item">
+            <a href="contacts.html" class="header__nav-link">Contacto</a>
           </li>
         </ul>
       </nav>
 
       <!-- Action Buttons -->
-      <div class="header-actions">
-        <div class="action-btn" id="searchToggleBtn" title="Buscar">
+      <div class="header__actions">
+        <div class="header__action-btn" id="searchToggleBtn" title="Buscar">
           <i class="fas fa-search"></i>
         </div>
-        <div class="action-btn" id="cartToggleBtn" title="Carrito">
+        <div class="header__action-btn" id="cartToggleBtn" title="Carrito">
           <i class="fas fa-shopping-bag"></i>
-          <span class="cart-badge" style="display: none;">0</span>
+          <span class="header__cart-badge" style="display: none;">0</span>
         </div>
-        <a href="contacts.html#appointment-section" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.8rem; letter-spacing: 1px;">Reservar Cita</a>
-        <div class="mobile-nav-toggle">
+        <a href="contacts.html#appointment-section" class="btn btn--primary" style="padding: 10px 20px; font-size: 0.8rem; letter-spacing: 1px;">Reservar Cita</a>
+        <div class="header__mobile-toggle">
           <i class="fas fa-bars"></i>
         </div>
       </div>
@@ -112,10 +112,10 @@
   <section class="page-banner">
     <div class="container">
       <h1 class="banner-title">Nuestros Procedimientos</h1>
-      <div class="breadcrumb">
+      <div class="page-banner__breadcrumb">
         <a href="index.html">Inicio</a>
-        <span class="breadcrumb-separator">/</span>
-        <span class="breadcrumb-current">Procedimientos Quirúrgicos y Estéticos</span>
+        <span class="page-banner__breadcrumb-separator">/</span>
+        <span class="page-banner__breadcrumb-current">Procedimientos Quirúrgicos y Estéticos</span>
       </div>
     </div>
   </section>
@@ -124,96 +124,96 @@
   <section class="section">
     <div class="container">
       <!-- Filter controls -->
-      <div class="services-tabs" style="margin-bottom: 60px;">
-        <button class="tab-btn active" data-filter="all">Todos los Catálogos</button>
-        <button class="tab-btn" data-filter="face">Facial</button>
-        <button class="tab-btn" data-filter="body">Corporal</button>
-        <button class="tab-btn" data-filter="breast">Mamario</button>
+      <div class="services__tabs" style="margin-bottom: 60px;">
+        <button class="services__tab-btn services__tab-btn--active" data-filter="all">Todos los Catálogos</button>
+        <button class="services__tab-btn" data-filter="face">Facial</button>
+        <button class="services__tab-btn" data-filter="body">Corporal</button>
+        <button class="services__tab-btn" data-filter="breast">Mamario</button>
       </div>
 
       <!-- Catalog grid -->
-      <div class="services-grid" style="grid-template-columns: repeat(3, 1fr); gap: 40px;">
+      <div class="services__grid" style="grid-template-columns: repeat(3, 1fr); gap: 40px;">
         <!-- Card 1 (Face) -->
         <div class="service-card" data-category="face">
-          <div class="service-img-wrap" style="height: 240px;">
-            <img class="service-card-img" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Lifting Facial">
+          <div class="service-card__img-wrap" style="height: 240px;">
+            <img class="service-card__img" src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=600&q=80" alt="Lifting Facial">
           </div>
-          <div class="service-content">
-            <h3 class="service-card-title">Lifting Facial Integral</h3>
-            <p class="service-card-desc">Redefine el óvalo facial eliminando la flacidez del cuello, mandíbula y mejillas para una apariencia radiante de 10 años menos.</p>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; border-top: 1px solid var(--gray-border); padding-top: 20px;">
-              <span style="font-size: 1.4rem; font-weight: 600; color: var(--main); font-family: var(--font-headers);">$1,450 <span style="font-size: 0.8rem; font-weight: 500; color: rgba(var(--black-rgb), 0.5);">Base</span></span>
-              <a href="contacts.html#appointment-section" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.75rem; letter-spacing: 0.5px;">Reservar</a>
+          <div class="service-card__content">
+            <h3 class="service-card__title">Lifting Facial Integral</h3>
+            <p class="service-card__desc">Redefine el óvalo facial eliminando la flacidez del cuello, mandíbula y mejillas para una apariencia radiante de 10 años menos.</p>
+            <div class="service-card__footer">
+              <span class="service-card__price">$1,450 <span class="service-card__price-label">Base</span></span>
+              <a href="contacts.html#appointment-section" class="btn btn--primary btn--small">Reservar</a>
             </div>
           </div>
         </div>
         <!-- Card 2 (Body) -->
         <div class="service-card" data-category="body">
-          <div class="service-img-wrap" style="height: 240px;">
-            <img class="service-card-img" src="https://images.unsplash.com/photo-1519823551278-64ac92834909?auto=format&fit=crop&w=600&q=80" alt="Body Correction">
+          <div class="service-card__img-wrap" style="height: 240px;">
+            <img class="service-card__img" src="https://images.unsplash.com/photo-1519823551278-64ac92834909?auto=format&fit=crop&w=600&q=80" alt="Body Correction">
           </div>
-          <div class="service-content">
-            <h3 class="service-card-title">Tonificación Corporal</h3>
-            <p class="service-card-desc">Remodelación muscular y estimulación celular mediante aparatología electromagnética selectiva y criolipólisis avanzada.</p>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; border-top: 1px solid var(--gray-border); padding-top: 20px;">
-              <span style="font-size: 1.4rem; font-weight: 600; color: var(--main); font-family: var(--font-headers);">$320 <span style="font-size: 0.8rem; font-weight: 500; color: rgba(var(--black-rgb), 0.5);">Sesión</span></span>
-              <a href="contacts.html#appointment-section" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.75rem; letter-spacing: 0.5px;">Reservar</a>
+          <div class="service-card__content">
+            <h3 class="service-card__title">Tonificación Corporal</h3>
+            <p class="service-card__desc">Remodelación muscular y estimulación celular mediante aparatología electromagnética selectiva y criolipólisis avanzada.</p>
+            <div class="service-card__footer">
+              <span class="service-card__price">$320 <span class="service-card__price-label">Sesión</span></span>
+              <a href="contacts.html#appointment-section" class="btn btn--primary btn--small">Reservar</a>
             </div>
           </div>
         </div>
         <!-- Card 3 (Body) -->
         <div class="service-card" data-category="body">
-          <div class="service-img-wrap" style="height: 240px;">
-            <img class="service-card-img" src="https://images.unsplash.com/photo-1579684389782-64d84b5e901a?auto=format&fit=crop&w=600&q=80" alt="Liposuccion">
+          <div class="service-card__img-wrap" style="height: 240px;">
+            <img class="service-card__img" src="https://images.unsplash.com/photo-1579684389782-64d84b5e901a?auto=format&fit=crop&w=600&q=80" alt="Liposuccion">
           </div>
-          <div class="service-content">
-            <h3 class="service-card-title">Liposucción Láser</h3>
-            <p class="service-card-desc">Lipoescultura de alta definición con tecnología láser para derretir la grasa rebelde y tensar la piel simultáneamente.</p>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; border-top: 1px solid var(--gray-border); padding-top: 20px;">
-              <span style="font-size: 1.4rem; font-weight: 600; color: var(--main); font-family: var(--font-headers);">$1,890 <span style="font-size: 0.8rem; font-weight: 500; color: rgba(var(--black-rgb), 0.5);">Zona</span></span>
-              <a href="contacts.html#appointment-section" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.75rem; letter-spacing: 0.5px;">Reservar</a>
+          <div class="service-card__content">
+            <h3 class="service-card__title">Liposucción Láser</h3>
+            <p class="service-card__desc">Lipoescultura de alta definición con tecnología láser para derretir la grasa rebelde y tensar la piel simultáneamente.</p>
+            <div class="service-card__footer">
+              <span class="service-card__price">$1,890 <span class="service-card__price-label">Zona</span></span>
+              <a href="contacts.html#appointment-section" class="btn btn--primary btn--small">Reservar</a>
             </div>
           </div>
         </div>
         <!-- Card 4 (Breast) -->
         <div class="service-card" data-category="breast">
-          <div class="service-img-wrap" style="height: 240px;">
-            <img class="service-card-img" src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=600&q=80" alt="Aumento Mamario">
+          <div class="service-card__img-wrap" style="height: 240px;">
+            <img class="service-card__img" src="https://images.unsplash.com/photo-1584515979956-d9f6e5d09982?auto=format&fit=crop&w=600&q=80" alt="Aumento Mamario">
           </div>
-          <div class="service-content">
-            <h3 class="service-card-title">Aumento de Pecho Premium</h3>
-            <p class="service-card-desc">Rediseño mamario completo utilizando prótesis francesas de última generación de gel de cohesividad total y perfil adaptado.</p>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; border-top: 1px solid var(--gray-border); padding-top: 20px;">
-              <span style="font-size: 1.4rem; font-weight: 600; color: var(--main); font-family: var(--font-headers);">$3,700 <span style="font-size: 0.8rem; font-weight: 500; color: rgba(var(--black-rgb), 0.5);">Total</span></span>
-              <a href="contacts.html#appointment-section" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.75rem; letter-spacing: 0.5px;">Reservar</a>
+          <div class="service-card__content">
+            <h3 class="service-card__title">Aumento de Pecho Premium</h3>
+            <p class="service-card__desc">Rediseño mamario completo utilizando prótesis francesas de última generación de gel de cohesividad total y perfil adaptado.</p>
+            <div class="service-card__footer">
+              <span class="service-card__price">$3,700 <span class="service-card__price-label">Total</span></span>
+              <a href="contacts.html#appointment-section" class="btn btn--primary btn--small">Reservar</a>
             </div>
           </div>
         </div>
         <!-- Card 5 (Face) -->
         <div class="service-card" data-category="face">
-          <div class="service-img-wrap" style="height: 240px;">
-            <img class="service-card-img" src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=600&q=80" alt="Blefaroplastia">
+          <div class="service-card__img-wrap" style="height: 240px;">
+            <img class="service-card__img" src="https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=600&q=80" alt="Blefaroplastia">
           </div>
-          <div class="service-content">
-            <h3 class="service-card-title">Blefaroplastia de Ojos</h3>
-            <p class="service-card-desc">Remueve la piel sobrante y las bolsas grasas de los párpados superiores e inferiores para devolver frescura a tu mirada.</p>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; border-top: 1px solid var(--gray-border); padding-top: 20px;">
-              <span style="font-size: 1.4rem; font-weight: 600; color: var(--main); font-family: var(--font-headers);">$450 <span style="font-size: 0.8rem; font-weight: 500; color: rgba(var(--black-rgb), 0.5);">Inicial</span></span>
-              <a href="contacts.html#appointment-section" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.75rem; letter-spacing: 0.5px;">Reservar</a>
+          <div class="service-card__content">
+            <h3 class="service-card__title">Blefaroplastia de Ojos</h3>
+            <p class="service-card__desc">Remueve la piel sobrante y las bolsas grasas de los párpados superiores e inferiores para devolver frescura a tu mirada.</p>
+            <div class="service-card__footer">
+              <span class="service-card__price">$450 <span class="service-card__price-label">Inicial</span></span>
+              <a href="contacts.html#appointment-section" class="btn btn--primary btn--small">Reservar</a>
             </div>
           </div>
         </div>
         <!-- Card 6 (Face) -->
         <div class="service-card" data-category="face">
-          <div class="service-img-wrap" style="height: 240px;">
-            <img class="service-card-img" src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80" alt="Chin Contouring">
+          <div class="service-card__img-wrap" style="height: 240px;">
+            <img class="service-card__img" src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=600&q=80" alt="Chin Contouring">
           </div>
-          <div class="service-content">
-            <h3 class="service-card-title">Perfilado de Mandíbula</h3>
-            <p class="service-card-desc">Armonización tridimensional del rostro mediante el uso estratégico de rellenos de ácido hialurónico reticulado de alta densidad.</p>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 15px; border-top: 1px solid var(--gray-border); padding-top: 20px;">
-              <span style="font-size: 1.4rem; font-weight: 600; color: var(--main); font-family: var(--font-headers);">$690 <span style="font-size: 0.8rem; font-weight: 500; color: rgba(var(--black-rgb), 0.5);">Área</span></span>
-              <a href="contacts.html#appointment-section" class="btn btn-primary" style="padding: 8px 18px; font-size: 0.75rem; letter-spacing: 0.5px;">Reservar</a>
+          <div class="service-card__content">
+            <h3 class="service-card__title">Perfilado de Mandíbula</h3>
+            <p class="service-card__desc">Armonización tridimensional del rostro mediante el uso estratégico de rellenos de ácido hialurónico reticulado de alta densidad.</p>
+            <div class="service-card__footer">
+              <span class="service-card__price">$690 <span class="service-card__price-label">Área</span></span>
+              <a href="contacts.html#appointment-section" class="btn btn--primary btn--small">Reservar</a>
             </div>
           </div>
         </div>
@@ -223,53 +223,53 @@
 
   <!-- Footer -->
   <footer class="footer">
-    <div class="footer-top">
+    <div class="footer__top">
       <div class="container">
-        <div class="footer-grid">
+        <div class="footer__grid">
           <!-- Column 1 -->
           <div>
-            <h3 class="footer-column-title">Sobre la Clínica</h3>
-            <p class="footer-about-text">Nuestra clínica médica estética proporciona procedimientos sutiles, seguros y altamente efectivos diseñados con rigor científico para celebrar y preservar tu belleza natural única.</p>
+            <h3 class="footer__column-title">Sobre la Clínica</h3>
+            <p class="footer__about-text">Nuestra clínica médica estética proporciona procedimientos sutiles, seguros y altamente efectivos diseñados con rigor científico para celebrar y preservar tu belleza natural única.</p>
             <div class="social-links">
-              <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
-              <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-              <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
-              <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+              <a href="#" class="social-links__link"><i class="fab fa-facebook-f"></i></a>
+              <a href="#" class="social-links__link"><i class="fab fa-instagram"></i></a>
+              <a href="#" class="social-links__link"><i class="fab fa-twitter"></i></a>
+              <a href="#" class="social-links__link"><i class="fab fa-youtube"></i></a>
             </div>
           </div>
           <!-- Column 2 -->
           <div>
-            <h3 class="footer-column-title">Enlaces Útiles</h3>
-            <ul class="footer-links">
-              <li><a href="about.html" class="footer-link">Sobre Nosotros</a></li>
-              <li><a href="services.html" class="footer-link">Procedimientos</a></li>
-              <li><a href="shop.html" class="footer-link">Tienda Virtual</a></li>
-              <li><a href="about.html#faq" class="footer-link">Preguntas Frecuentes</a></li>
-              <li><a href="contacts.html" class="footer-link">Contacto</a></li>
+            <h3 class="footer__column-title">Enlaces Útiles</h3>
+            <ul class="footer__links">
+              <li><a href="about.html" class="footer__link">Sobre Nosotros</a></li>
+              <li><a href="services.html" class="footer__link">Procedimientos</a></li>
+              <li><a href="shop.html" class="footer__link">Tienda Virtual</a></li>
+              <li><a href="about.html#faq" class="footer__link">Preguntas Frecuentes</a></li>
+              <li><a href="contacts.html" class="footer__link">Contacto</a></li>
             </ul>
           </div>
           <!-- Column 3 -->
           <div>
-            <h3 class="footer-column-title">Procedimientos</h3>
-            <ul class="footer-links">
-              <li><a href="services.html" class="footer-link">Lifting Facial</a></li>
-              <li><a href="services.html" class="footer-link">Corrección Corporal</a></li>
-              <li><a href="services.html" class="footer-link">Aumento Mamario</a></li>
-              <li><a href="services.html" class="footer-link">Liposucción Láser</a></li>
-              <li><a href="services.html" class="footer-link">Rejuvenecimiento</a></li>
+            <h3 class="footer__column-title">Procedimientos</h3>
+            <ul class="footer__links">
+              <li><a href="services.html" class="footer__link">Lifting Facial</a></li>
+              <li><a href="services.html" class="footer__link">Corrección Corporal</a></li>
+              <li><a href="services.html" class="footer__link">Aumento Mamario</a></li>
+              <li><a href="services.html" class="footer__link">Liposucción Láser</a></li>
+              <li><a href="services.html" class="footer__link">Rejuvenecimiento</a></li>
             </ul>
           </div>
           <!-- Column 4 -->
           <div>
-            <h3 class="footer-column-title">Boletín Informativo</h3>
-            <p class="newsletter-text">Suscríbete para recibir noticias, ofertas exclusivas en cosméticos y guías médicas estéticas.</p>
-            <form class="newsletter-form" id="newsletterForm">
-              <input class="newsletter-input" type="email" placeholder="Tu correo electrónico..." required>
-              <button class="newsletter-submit" type="submit">
+            <h3 class="footer__column-title">Boletín Informativo</h3>
+            <p class="footer__newsletter-text">Suscríbete para recibir noticias, ofertas exclusivas en cosméticos y guías médicas estéticas.</p>
+            <form class="footer__newsletter-form" id="newsletterForm">
+              <input class="footer__newsletter-input" type="email" placeholder="Tu correo electrónico..." required>
+              <button class="footer__newsletter-submit" type="submit">
                 <i class="far fa-paper-plane"></i>
               </button>
             </form>
-            <div class="newsletter-checkbox">
+            <div class="footer__newsletter-checkbox">
               <input type="checkbox" id="newsletterAgree" required>
               <label for="newsletterAgree">Acepto los <a href="about.html#faq" style="color: var(--main);">términos y condiciones</a> de privacidad de Ellemed.</label>
             </div>
@@ -280,11 +280,11 @@
 
     <!-- Bottom Bar -->
     <div class="container">
-      <div class="footer-bottom">
-        <div class="footer-copyright">
+      <div class="footer__bottom">
+        <div class="footer__copyright">
           &copy; 2026 Ellemed Clinic. Todos los derechos reservados. Creado para demostración estética de lujo.
         </div>
-        <div class="footer-credits">
+        <div class="footer__credits">
           Diseño Original por <a href="https://themeforest.net/user/like-themes" target="_blank">Like-themes</a> • Recreación de Alto Nivel
         </div>
       </div>
@@ -294,40 +294,40 @@
   <!-- Shopping Cart Drawer -->
   <div class="drawer-overlay" id="drawerOverlay"></div>
   <div class="cart-drawer" id="cartDrawer">
-    <div class="cart-drawer-header">
-      <h3 class="cart-drawer-title">Tu Carrito de Compras</h3>
-      <div class="cart-close-btn" id="cartCloseBtn">
+    <div class="cart-drawer__header">
+      <h3 class="cart-drawer__title">Tu Carrito de Compras</h3>
+      <div class="cart-drawer__close-btn" id="cartCloseBtn">
         <i class="fas fa-times"></i>
       </div>
     </div>
-    <div class="cart-drawer-body">
-      <div class="cart-empty-message">
+    <div class="cart-drawer__body">
+      <div class="cart-drawer__empty-message">
         <i class="fas fa-shopping-bag"></i>
         <p>Tu carrito está actualmente vacío.</p>
       </div>
     </div>
-    <div class="cart-drawer-footer">
-      <div class="cart-subtotal-row">
+    <div class="cart-drawer__footer">
+      <div class="cart-drawer__subtotal-row">
         <span>Subtotal:</span>
-        <span class="cart-subtotal-price">$0.00</span>
+        <span class="cart-drawer__subtotal-price">$0.00</span>
       </div>
-      <div class="cart-action-buttons">
-        <button class="btn btn-primary" id="checkoutBtn" style="width: 100%;">Proceder al Pago Seguro</button>
-        <a href="shop.html" class="btn btn-secondary" style="width: 100%;" onclick="document.getElementById('cartCloseBtn').click();">Seguir Comprando</a>
+      <div class="cart-drawer__actions">
+        <button class="btn btn--primary" id="checkoutBtn" style="width: 100%;">Proceder al Pago Seguro</button>
+        <a href="shop.html" class="btn btn--secondary" style="width: 100%;" onclick="document.getElementById('cartCloseBtn').click();">Seguir Comprando</a>
       </div>
     </div>
   </div>
 
   <!-- Search Overlay -->
   <div class="search-overlay" id="searchOverlay">
-    <div class="search-overlay-close" id="searchOverlayClose">
+    <div class="search-overlay__close" id="searchOverlayClose">
       <i class="fas fa-times"></i>
     </div>
-    <div class="search-form-wrap">
-      <h3 class="search-overlay-title">¿Qué estás buscando?</h3>
-      <form class="search-input-group" id="searchOverlayForm">
-        <input class="search-input-field" type="text" id="searchOverlayInput" placeholder="Ej. Blefaroplastia, Serum, Lifting..." required>
-        <button class="search-submit-btn" type="submit">
+    <div class="search-overlay__form-wrap">
+      <h3 class="search-overlay__title">¿Qué estás buscando?</h3>
+      <form class="search-overlay__input-group" id="searchOverlayForm">
+        <input class="search-overlay__input" type="text" id="searchOverlayInput" placeholder="Ej. Blefaroplastia, Serum, Lifting..." required>
+        <button class="search-overlay__submit" type="submit">
           <i class="fas fa-search"></i>
         </button>
       </form>
